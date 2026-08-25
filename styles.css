@@ -210,6 +210,7 @@ a{ color:inherit; text-decoration:none; }
   font-size:1rem;
   color:var(--cream);
 }
+.marquee-set{ display:inline-flex; align-items:center; gap:14px; }
 .marquee-track span{ opacity:0.92; }
 @keyframes scroll-marquee{
   from{ transform:translateX(0); }
@@ -336,7 +337,12 @@ a{ color:inherit; text-decoration:none; }
   .nav-toggle.is-open span:nth-child(3){ transform:translateY(-7px) rotate(-45deg); }
 
   .hero{ padding-bottom:78px; }
-  .marquee-track{ animation-duration:60s; font-size:0.85rem; }
+  .marquee-track{ animation:none; width:100%; justify-content:center; }
+  .marquee-set{
+    flex-wrap:wrap; white-space:normal;
+    justify-content:center; row-gap:6px;
+  }
+  .marquee-set-dup{ display:none; }
   .legado{ padding-block:96px 80px; }
   .servicos, .visite{ padding-block:88px; }
   .service-grid{ grid-template-columns:1fr 1fr; gap:16px; }
